@@ -1,5 +1,5 @@
 {
- "key": "2e8e2f3",
+ "key": "d824be88",
  "stars": 89,
  "contributions": 1507,
  "repos": 14,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "Kotlin",
-   24616644
+   24617030
   ],
   [
    "Java",
@@ -133,9 +133,13 @@
    {
     "c": 22,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
