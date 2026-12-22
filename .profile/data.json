@@ -1,9 +1,9 @@
 {
- "key": "73eca301",
- "stars": 90,
- "contributions": 1551,
+ "key": "b39582f",
+ "stars": 91,
+ "contributions": 1553,
  "repos": 14,
- "followers": 12,
+ "followers": 13,
  "languages": [
   [
    "Kotlin",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 5,
     "day": 22,
     "today": true
    },
@@ -156,7 +156,7 @@
    "url": "https://github.com/JettaXP/pixelGram-android",
    "text": "A Telegram client for Android written from scratch in Kotlin and Jetpack Compose with Material 3 Expressive, built on TDLib.",
    "fork": false,
-   "stars": 40,
+   "stars": 41,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -213,6 +213,20 @@
  ],
  "all": [
   {
+   "name": "pixelGram-android",
+   "url": "https://github.com/JettaXP/pixelGram-android",
+   "text": "A Telegram client for Android written from scratch in Kotlin and Jetpack Compose with Material 3 Expressive, built on TDLib.",
+   "fork": false,
+   "stars": 41,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "md3e"
+   ]
+  },
+  {
    "name": "pixelGram",
    "url": "https://github.com/JettaXP/pixelGram",
    "text": "Telegram desktop  client in Kotlin with Material 3 Expressive design. (TDLib)",
@@ -225,20 +239,6 @@
     "md3",
     "md3e",
     "telegram"
-   ]
-  },
-  {
-   "name": "pixelGram-android",
-   "url": "https://github.com/JettaXP/pixelGram-android",
-   "text": "A Telegram client for Android written from scratch in Kotlin and Jetpack Compose with Material 3 Expressive, built on TDLib.",
-   "fork": false,
-   "stars": 40,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "md3e"
    ]
   },
   {
