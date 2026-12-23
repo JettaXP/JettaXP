@@ -1,6 +1,6 @@
 {
- "key": "f21bf78e",
- "stars": 91,
+ "key": "ffeaab8f",
+ "stars": 90,
  "contributions": 1559,
  "repos": 14,
  "followers": 13,
@@ -160,7 +160,7 @@
    "url": "https://github.com/JettaXP/pixelGram-android",
    "text": "A Telegram client for Android written from scratch in Kotlin and Jetpack Compose with Material 3 Expressive, built on TDLib.",
    "fork": false,
-   "stars": 41,
+   "stars": 42,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -201,7 +201,7 @@
    "url": "https://github.com/JettaXP/Telegram-CLI",
    "text": "a full-featured and blazing fast telegram client for linux terminals, built from scratch in c++20 with tdlib and ftxui. features multi-theme support, realtime messaging, full keyboard-driven navigation, and custom user badges via exteraGram api integration.",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "C++",
    "topics": []
   },
@@ -210,7 +210,7 @@
    "url": "https://github.com/JettaXP/OkakOS",
    "text": "a custom, ready-to-use arch linux distribution featuring a graphical installer, kde plasma, fish shell, and unique easter eggs.",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "Shell",
    "topics": []
   }
@@ -221,7 +221,7 @@
    "url": "https://github.com/JettaXP/pixelGram-android",
    "text": "A Telegram client for Android written from scratch in Kotlin and Jetpack Compose with Material 3 Expressive, built on TDLib.",
    "fork": false,
-   "stars": 41,
+   "stars": 42,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -273,24 +273,6 @@
    "topics": []
   },
   {
-   "name": "OkakOS",
-   "url": "https://github.com/JettaXP/OkakOS",
-   "text": "a custom, ready-to-use arch linux distribution featuring a graphical installer, kde plasma, fish shell, and unique easter eggs.",
-   "fork": false,
-   "stars": 1,
-   "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "Telegram-CLI",
-   "url": "https://github.com/JettaXP/Telegram-CLI",
-   "text": "a full-featured and blazing fast telegram client for linux terminals, built from scratch in c++20 with tdlib and ftxui. features multi-theme support, realtime messaging, full keyboard-driven navigation, and custom user badges via exteraGram api integration.",
-   "fork": false,
-   "stars": 1,
-   "language": "C++",
-   "topics": []
-  },
-  {
    "name": "flathub",
    "url": "https://github.com/JettaXP/flathub",
    "text": "Issue tracker and new submissions",
@@ -318,6 +300,15 @@
    "topics": []
   },
   {
+   "name": "OkakOS",
+   "url": "https://github.com/JettaXP/OkakOS",
+   "text": "a custom, ready-to-use arch linux distribution featuring a graphical installer, kde plasma, fish shell, and unique easter eggs.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
    "name": "jettaxp.github.io",
    "url": "https://github.com/JettaXP/jettaxp.github.io",
    "text": "вц дай денег",
@@ -342,6 +333,15 @@
    "fork": false,
    "stars": 0,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Telegram-CLI",
+   "url": "https://github.com/JettaXP/Telegram-CLI",
+   "text": "a full-featured and blazing fast telegram client for linux terminals, built from scratch in c++20 with tdlib and ftxui. features multi-theme support, realtime messaging, full keyboard-driven navigation, and custom user badges via exteraGram api integration.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
    "topics": []
   },
   {
