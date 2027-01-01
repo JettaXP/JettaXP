@@ -1,13 +1,13 @@
 {
- "key": "44884557",
- "stars": 111,
- "contributions": 1654,
+ "key": "c32a3b5b",
+ "stars": 112,
+ "contributions": 1666,
  "repos": 16,
  "followers": 15,
  "languages": [
   [
    "Kotlin",
-   25515042
+   25628156
   ],
   [
    "Java",
@@ -15,7 +15,7 @@
   ],
   [
    "C++",
-   1551347
+   1552512
   ],
   [
    "HTML",
@@ -131,12 +131,12 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 14,
     "day": 31,
     "today": false
    },
    {
-    "c": 4,
+    "c": 10,
     "day": 1,
     "today": true
    },
@@ -153,7 +153,7 @@
    "url": "https://github.com/JettaXP/pixelGram",
    "text": "Telegram desktop  client in Kotlin with Material 3 Expressive design. (TDLib)",
    "fork": false,
-   "stars": 51,
+   "stars": 52,
    "language": "Kotlin",
    "topics": [
     "desktop",
@@ -243,7 +243,7 @@
    "url": "https://github.com/JettaXP/pixelGram",
    "text": "Telegram desktop  client in Kotlin with Material 3 Expressive design. (TDLib)",
    "fork": false,
-   "stars": 51,
+   "stars": 52,
    "language": "Kotlin",
    "topics": [
     "desktop",
